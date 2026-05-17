@@ -1,0 +1,24 @@
+{
+  "name": "bridgedoc-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BridgeDoc backend — Claude-powered research-to-production codebase analysis.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "mock": "node scripts/run-mock.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:fixture": "node test.js fixtures/face_detector.cpp"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "zod": "^3.23.8"
+  }
+}
