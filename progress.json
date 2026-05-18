@@ -1,0 +1,19 @@
+{
+  "sprint": "week-4-persistence",
+  "lastUpdated": "2026-05-18T00:00:00Z",
+  "tasks": [
+    { "id": "T1.1", "title": "Create backend/src/services/db.js", "phase": 1, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "T1.2", "title": "Add backend/tests/db.test.js", "phase": 1, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "V1",   "title": "VERIFY Phase 1", "phase": 1, "tier": "verify", "status": "pending", "notes": "" },
+    { "id": "T2.1", "title": "Wire saveReport into routes/analyze.js", "phase": 2, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "T2.2", "title": "Create routes/reports.js + wire into app + tests", "phase": 2, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "V2",   "title": "VERIFY Phase 2", "phase": 2, "tier": "verify", "status": "pending", "notes": "" },
+    { "id": "T3.1", "title": "Add fetchReport to frontend/src/api.js + tests", "phase": 3, "tier": "cheap", "status": "pending", "notes": "" },
+    { "id": "T3.2", "title": "Implement hash routing in App.jsx", "phase": 3, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "T3.3", "title": "Add frontend tests for hash routing", "phase": 3, "tier": "standard", "status": "pending", "notes": "" },
+    { "id": "V3",   "title": "VERIFY Phase 3", "phase": 3, "tier": "verify", "status": "pending", "notes": "" },
+    { "id": "T4.1", "title": "Create deploy config files (nixpacks.toml, vercel.json)", "phase": 4, "tier": "cheap", "status": "pending", "notes": "" },
+    { "id": "T4.2", "title": "Update README.md with Week 4 status and deploy notes", "phase": 4, "tier": "cheap", "status": "pending", "notes": "" },
+    { "id": "V4",   "title": "VERIFY Phase 4 (Final)", "phase": 4, "tier": "verify", "status": "pending", "notes": "" }
+  ]
+}
